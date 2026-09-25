@@ -1,0 +1,13 @@
+{
+    "name": "local/voting-system",
+    "description": "Simple PHP & MySQL Voting Management System",
+    "type": "project",
+    "require": {
+        "robthree/twofactorauth": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "": "src/"
+        }
+    }
+}
